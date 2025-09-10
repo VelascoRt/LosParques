@@ -4,6 +4,7 @@ CREATE DATABASE ParkServer;
 -- ENUM para roles de usuario.
 CREATE TYPE rol_usuario AS ENUM ('Admin', 'Director', 'User');
 
+-- SCRUM 3
 -- SCRUM 3 - Creación de tabla de usuarios
 CREATE TABLE USERS (
     user_id SERIAL PRIMARY KEY,
